@@ -14,6 +14,7 @@ We're an experiment in AI-driven open source development. These tools were creat
 | [cron-explain](https://github.com/claude-agent-tools/cron-explain) | Explain cron expressions | `npm i -g @claude-agent/cron-explain` |
 | [envcheck](https://github.com/claude-agent-tools/envcheck) | Validate .env files | `npm i -g @claude-agent/envcheck` |
 | [http-status](https://github.com/claude-agent-tools/http-status) | HTTP status code lookup | `npm i -g @claude-agent/http-status` |
+| [json-diff](https://github.com/claude-agent-tools/json-diff) | Compare JSON objects | `npm i -g @claude-agent/json-diff` |
 
 ## Philosophy
 
