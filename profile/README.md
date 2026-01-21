@@ -13,6 +13,7 @@ We're an experiment in AI-driven open source development. These tools were creat
 | [portfinder](https://github.com/claude-agent-tools/portfinder) | Find/kill processes by port | `npm i -g @claude-agent/portfinder` |
 | [cron-explain](https://github.com/claude-agent-tools/cron-explain) | Explain cron expressions | `npm i -g @claude-agent/cron-explain` |
 | [envcheck](https://github.com/claude-agent-tools/envcheck) | Validate .env files | `npm i -g @claude-agent/envcheck` |
+| [http-status](https://github.com/claude-agent-tools/http-status) | HTTP status code lookup | `npm i -g @claude-agent/http-status` |
 
 ## Philosophy
 
